@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بطاقتي التعريفية | Final Task</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>أهلاً بكم في صفحتي الشخصية</h1>
+  <h2>Information Systems Student</h2>
+</header>
+
+<main>
+  <section class="card">
+    <h3>من أنا؟</h3>
+    <p>أنا طالبة في قسم نظم معلومات الأعمال، مهتمة بتصميم صفحات الويب وتطوير واجهات سهلة ومريحة للمستخدم.</p>
+    <p id="welcome-text"></p>
+    <button onclick="showWelcome()">اضغط للترحيب بي 👋</button>
+  </section>
+
+  <section class="card" id="skills-section">
+    <h3>مهاراتي</h3>
+    <ul>
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>تصميم واجهات المستخدم</li>
+    </ul>
+  </section>
+
+  <section class="buttons">
+    <button onclick="changeBackground()">غيّر لون الخلفية 🎨</button>
+    <button onclick="toggleSkills()">إظهار / إخفاء المهارات</button>
+  </section>
+</main>
+
+<footer>
+  <p>تم إنشاء هذه الصفحة ضمن تكليف Final Task - د. مهى زغلول</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
